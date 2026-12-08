@@ -22,6 +22,7 @@ h1{font-size:clamp(23px,4vw,33px);line-height:1.35;margin:0 0 12px}
 .btn:hover{background:#a94a15}
 .btn.alt{background:var(--accent2)}
 .btn.alt:hover{background:#0b5540}
+.btn.ghost{background:#fff;color:var(--brand);border:1.5px solid var(--brand)}
 .price-note{display:block;font-size:13px;color:var(--muted);margin-top:8px}
 img.cover{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff;display:block}
 section{padding:20px 0;border-top:1px solid var(--line)}
@@ -31,6 +32,8 @@ ul.list li{margin:5px 0}
 figure{margin:0}
 figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff;display:block}
 figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.shots{grid-template-columns:1fr}}
 details{border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px 14px;margin:9px 0}
 summary{font-weight:600;cursor:pointer}
 details p{margin:8px 0 0;color:#333b48}
@@ -46,3 +49,5 @@ footer.site p{margin:6px 0}
 .note{font-size:14px;color:var(--muted)}
 .free{background:#f0f7f2;border:1px solid #cfe6d8;border-radius:14px;padding:16px}
 .free h2{margin-top:0}
+.demo{background:#eef4f8;border:1px solid #cfe0ea;border-radius:14px;padding:16px}
+.demo h2{margin-top:0}
